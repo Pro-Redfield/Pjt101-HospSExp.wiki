@@ -1,4 +1,9 @@
-Welcome to the Pjt101-HospSExp wiki!
+Bem vindo ao wiki do projeto de sistema web para o hospital Santo Expedito!
 
-Utilizando no projeto
-java SE 1.8
+Stack do projeto
+
+* Java 8
+* Mysql
+* Maven
+* Spring
+* Hibernate
